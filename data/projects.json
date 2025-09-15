@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Netflix Logo Animation",
+    "status": "Completed",
+    "description": "A visually engaging animation of the iconic Netflix logo, created using pure HTML and CSS. This project highlights a creative approach to CSS animations, showcasing proficiency in keyframe animations, transitions, and transformations to bring a static logo to life.",
+    "links": [
+      {
+        "type": "LinkedIn Post",
+        "url": "https://www.linkedin.com/posts/vishaal-s-n1701_uidesign-frontenddevelopment-css-activity-7297309988169928706-RspT"
+      }
+    ]
+  },
+  {
+    "title": "Responsive YouTube Clone",
+    "status": "Completed",
+    "description": "A dynamic and responsive YouTube clone built using HTML, CSS, and JavaScript. This project demonstrates strong front-end development skills, including flexible grid layouts and responsive design principles, ensuring a seamless user experience across all devices.",
+    "links": [
+      { "type": "GitHub Repo", "url": "https://github.com/vishaal17011210/Youtube-Clone" },
+      { "type": "LinkedIn Post", "url": "https://www.linkedin.com/posts/vishaal-s-n1701_webdevelopment-html-css-activity-7295165372217884672-rwam" },
+      { "type": "Live Demo", "url": "https://sparkly-marzipan-6cc851.netlify.app/" }
+    ]
+  },
+
+  {
+    "title": " My Own Chat Application Using Python",
+    "status": "Completed",
+    "description": "A simple, yet functional, chat application developed using Python. This project demonstrates fundamental programming concepts and network communication principles, providing a solid example of a back-end focused application.",
+    "links": [
+      { "type": "GitHub Repo", "url": "https://github.com/Vishaal1712/chat-application-v1" },
+      { "type": "LinkedIn Post", "url": "https://www.linkedin.com/posts/vishaal-s-n1701_python-networking-socketprogramming-activity-7341149952762388480-Za_H?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF7BmVQBq0sslBBtjm5jrXgQtpgxfLc4CQo" }
+    ]
+  },
+
+    {
+    "title": "Spotify Track Data Analysis using Python",
+    "status": "Completed",
+    "description": "An in-depth analysis of Spotify track data using Python. This project showcases proficiency in data manipulation and statistical analysis, using libraries such as Pandas to uncover trends and patterns within a rich dataset of music tracks.",
+    "links": [
+      { "type": "GitHub Repo", "url": "https://github.com/Vishaal1712/Spotify-Track-Data-Analysis-using-Python" },
+      { "type": "LinkedIn Post", "url": "https://www.linkedin.com/posts/vishaal-s-n1701_python-spotifyapi-dataanalysis-activity-7341449155690557440-Cu-t?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF7BmVQBq0sslBBtjm5jrXgQtpgxfLc4CQo" }
+    ]
+  },
+
+ {
+    "title": " Retail Sales Insights for Blinkit",
+    "status": "Completed",
+    "description": "A comprehensive data analysis project focused on retail sales data from Blinkit. This project involved cleaning, processing, and visualizing data to provide key business insights and recommendations, demonstrating strong data storytelling and analytical skills.",
+    "links": [
+      { "type": "GitHub Repo", "url": "https://github.com/Vishaal1712/Blinkit-Data-Analyst-Project" },
+      { "type": "LinkedIn Post", "url": "https://www.linkedin.com/posts/vishaal-s-n1701_dataanalysis-python-retailanalytics-activity-7344052981484376065-4YuH?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF7BmVQBq0sslBBtjm5jrXgQtpgxfLc4CQo" }
+    ]
+ },
+
+ {
+    "title": "E-commerce Customer Analysis",
+    "status": "Completed",
+    "description": "A detailed analysis of e-commerce customer data. The project's goal was to segment customers based on their purchasing behavior, helping to inform marketing strategies and improve customer engagement. It demonstrates skills in data-driven decision-making and customer analytics.",
+    "links": [
+      { "type": "GitHub Repo", "url": "https://github.com/Vishaal1712/E-commerce-Customer-Analysis" },
+      { "type": "LinkedIn Post", "url": "https://www.linkedin.com/posts/vishaal-s-n1701_dataanalysis-python-ecommerce-activity-7359084994436247552-Pson?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF7BmVQBq0sslBBtjm5jrXgQtpgxfLc4CQo" }
+    ]
+ },
+
+ {
+    "title": "Bank Loan Analysis Report",
+    "status": "Completed",
+    "description": "A data analytics project that involved creating a detailed report on bank loan data. The analysis aimed to identify risk factors and trends in loan applications, showcasing the ability to handle financial datasets and present findings in a clear, concise manner.",
+    "links": [
+      { "type": "GitHub Repo", "url": "https://github.com/Vishaal1712/Bank-Loan-Analysis-Report" },
+      { "type": "LinkedIn Post", "url": "https://www.linkedin.com/posts/vishaal-s-n1701_dataanalytics-python-datascience-activity-7366579027555405825-LsW2?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF7BmVQBq0sslBBtjm5jrXgQtpgxfLc4CQo" }
+    ]
+ }
+
+]

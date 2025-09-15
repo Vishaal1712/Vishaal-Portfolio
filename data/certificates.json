@@ -1,0 +1,33 @@
+[
+  {
+    "title": "HTML & CSS Certificate",
+    "source": "GUVI",
+    "description": "This certification from GUVI validates a strong understanding of HTML5 and CSS3, including the ability to build well-structured and styled web pages..",
+    "image": "images/html&css certificate.jpeg"
+  },
+  {
+    "title": "JavaScript Certificate",
+    "source": "GUVI",
+    "description": "This certification from GUVI signifies a solid grasp of core JavaScript concepts, including DOM manipulation, event handling, and asynchronous programming, essential for creating interactive web applications.",
+    "image": "images/javascript certificate.jpeg"
+  },
+  {
+    "title": "AWS Certificate",
+    "source": "GUVI",
+    "description": "The AWS certification from GUVI demonstrates a foundational knowledge of cloud computing and Amazon Web Services, including key concepts like virtual servers, storage, and networking.",
+    "image": "images/AWS certificate.jpeg"
+  },
+  {
+    "title": "Git Certificate",
+    "source": "GUVI",
+    "description": "This certificate confirms proficiency in Git, a widely used version control system. It shows an understanding of essential commands for managing project history and collaborating with other developers.",
+    "image": "images/git certificate.jpeg"
+  },
+  {
+    "title": "Deloitte Data Analytics Job Simulation",
+    "source": "Forage",
+    "description": "A hands-on job simulation with Deloitte and Forage, where I gained practical experience in data analytics by working on a real-world case study. This experience honed my analytical skills and provided insight into professional workflows.",
+    "image": "images/deloitte certificate.jpeg"
+  }
+  
+]
